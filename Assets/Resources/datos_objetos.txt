@@ -1,0 +1,14 @@
+{
+  "tarjetas": [
+    { "nombre_imagen": "27", "palabra_correcta": "PHONE" },
+    { "nombre_imagen": "28", "palabra_correcta": "COMPUTER" },
+    { "nombre_imagen": "29", "palabra_correcta": "PENCIL" },
+    { "nombre_imagen": "30", "palabra_correcta": "BOOK" },
+    { "nombre_imagen": "31", "palabra_correcta": "CHAIR" },
+    { "nombre_imagen": "32", "palabra_correcta": "BED" },
+    { "nombre_imagen": "33", "palabra_correcta": "PEN" },
+    { "nombre_imagen": "34", "palabra_correcta": "BACKPACK" },
+    { "nombre_imagen": "35", "palabra_correcta": "WATCH" },
+    { "nombre_imagen": "36", "palabra_correcta": "KEY" }
+  ]
+}
