@@ -1,0 +1,14 @@
+{
+  "tarjetas": [
+    { "nombre_imagen": "17", "palabra_correcta": "DOG" },
+    { "nombre_imagen": "18", "palabra_correcta": "CAT" },
+    { "nombre_imagen": "19", "palabra_correcta": "HORSE" },
+    { "nombre_imagen": "20", "palabra_correcta": "COW" },
+    { "nombre_imagen": "21", "palabra_correcta": "PIG" },
+    { "nombre_imagen": "22", "palabra_correcta": "HEN" },
+    { "nombre_imagen": "23", "palabra_correcta": "SHEEP" },
+    { "nombre_imagen": "24", "palabra_correcta": "GOAT" },
+    { "nombre_imagen": "25", "palabra_correcta": "RABBIT" },
+    { "nombre_imagen": "26", "palabra_correcta": "BIRD" }
+  ]
+}

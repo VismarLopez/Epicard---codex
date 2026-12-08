@@ -1,0 +1,14 @@
+{
+  "tarjetas": [
+    { "nombre_imagen": "37", "palabra_correcta": "RICE" },
+    { "nombre_imagen": "38", "palabra_correcta": "BREAD" },
+    { "nombre_imagen": "39", "palabra_correcta": "EGG" },
+    { "nombre_imagen": "40", "palabra_correcta": "CHICKEN" },
+    { "nombre_imagen": "41", "palabra_correcta": "POTATO" },
+    { "nombre_imagen": "42", "palabra_correcta": "APPLE" },
+    { "nombre_imagen": "43", "palabra_correcta": "BANANA" },
+    { "nombre_imagen": "44", "palabra_correcta": "CARROT" },
+    { "nombre_imagen": "45", "palabra_correcta": "CHEESE" },
+    { "nombre_imagen": "46", "palabra_correcta": "PASTA" }
+  ]
+}
