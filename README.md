@@ -6,7 +6,6 @@ Juego interactivo orientado al aprendizaje del idioma inglés mediante  cartas, 
 - **Repositorio oficial en GitHub:** https://github.com/VismarLopez/Epicard---codex
 - **Descarga directa del código fuente (ZIP):** https://github.com/VismarLopez/Epicard---codex/archive/refs/heads/main.zip
 - **Descarga de Unity Hub:** https://unity.com/download
-- **Archivo de versiones de Unity (Unity 2022):** https://unity.com/releases/editor/archive
 - **DB Browser for SQLite (opcional, para visualizar la base de datos):** https://sqlitebrowser.org/dl/
 
 ---
@@ -69,7 +68,7 @@ Antes de abrir el proyecto, asegúrate de contar con lo siguiente en tu computad
 ## 5. Pasos para ejecutar y probar el proyecto
 
 1. **Abrir la escena inicial (`EscenaCarga`):**
-   - En el panel inferior **Project**, entra a la carpeta `Assets` (y su subcarpeta de escenas si corresponde) y haz doble clic sobre **`EscenaCarga`** para cargarla como punto de inicio.
+   - En el panel inferior **Project**, entra a la carpeta `Assets/Scene` y haz doble clic sobre **`EscenaCarga`** para cargarla como punto de inicio.
 2. **Iniciar la ejecución:**
    - Haz clic en el botón **Play** (`▶`) ubicado en el centro de la barra superior del editor de Unity.
    - Espera a que el botón se ilumine y la aplicación corra dentro de la pestaña **Game**.
