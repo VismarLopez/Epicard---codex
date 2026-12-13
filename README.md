@@ -58,10 +58,11 @@ Antes de abrir el proyecto, asegúrate de contar con lo siguiente en tu computad
 4. **Verificar las escenas en Build Settings:**
    - En el menú superior de Unity, haz clic en **File > Build Settings...**.
    - Verifica que en la lista **Scenes In Build** aparezcan las escenas del proyecto y que tengan marcada su casilla de verificación a la izquierda, con **`EscenaCarga`** como punto de inicio / primera escena.
-   - Si la lista aparece vacía o falta `EscenaCarga` u otra escena, abre la carpeta `Assets` en el panel **Project** (abajo), busca el archivo **`EscenaCarga`** (y demás escenas del juego) y arrástralos dentro de **Scenes In Build** en orden. Cierra la ventana de *Build Settings*.
-5. **Configurar la vista de pantalla (Game View):**
+   - Si la lista aparece vacía o falta `EscenaCarga` u otra escena, abre la carpeta `Assets>Scene` en el panel **Project** (abajo), busca el archivo **`EscenaCarga`** (y demás escenas del juego) y arrástralos dentro de **Scenes In Build** en orden(1 EscenaCarga, 2 Registro, 3 MenuJuego). Cierra la ventana de *Build Settings*.
+5. **Configurar la vista de pantalla (Game View / Simulator):**
    - Haz clic en la pestaña **Game** (junto a la pestaña *Scene* en el panel central).
-   - En la barra superior de la pestaña *Game*, haz clic en el desplegable de resolución/aspecto (donde dice *Free Aspect* o una resolución) y selecciona la proporción o resolución correspondiente al proyecto para que los elementos de interfaz se visualicen correctamente.
+     - **Opción 1 (Simulator):** Cambia a la vista **Simulator** y selecciona el dispositivo **Samsung Galaxy J7 2017** para probar cómo se ajusta la interfaz en un equipo móvil.
+     - **Opción 2 (Resolución personalizada):** En la barra superior de la pestaña **Game**, abre el desplegable de resolución/aspecto (donde dice *Free Aspect* o una resolución), haz clic en `+` para crear una configuración personalizada llamada **`Android (1080x1920)`** (`1080` de ancho × `1920` de alto) y selecciónala para que los elementos de interfaz se visualicen correctamente.
 
 ---
 
